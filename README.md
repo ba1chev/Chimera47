@@ -1,4 +1,4 @@
-# Chimera-47
+# Chimera47
 
 Eight-class Windows malware family classifier built on top of behavioral API call traces. Three classical machine-learning models are trained on the same data pipeline and compared head-to-head, so the project doubles as a small empirical study of which inductive bias actually helps on short, vocabulary-bounded API sequences.
 
@@ -63,7 +63,7 @@ All three models share one identical protocol — same split, same CV folds, sam
 ## Directory tree
 
 ```
-Chimera-47/
+Chimera47/
 ├── notebooks/
 │   ├── 00_theoretical.ipynb        # Math derivations: SVM dual, OvO voting, MNLR softmax, Markov likelihood
 │   └── 01_experiment.ipynb         # End-to-end pipeline + 3-model comparison on MAL-API-2019
